@@ -1,2 +1,2 @@
-# login_php_mysql
+# Question Generator
 User login using php and mysql in localhost
